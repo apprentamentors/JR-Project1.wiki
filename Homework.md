@@ -3,3 +3,7 @@ Page where I will have my homework for the week.
 
 
 ## Resources
+[Video #1](https://www.youtube.com/watch?v=m-cRRCvW9U4)
+
+## Exercises
+
