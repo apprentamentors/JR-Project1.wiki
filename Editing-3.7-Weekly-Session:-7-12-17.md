@@ -24,5 +24,6 @@
 
 # Homework
 
-1. Core Concepts ==> Create a module for the following: Understand an event-based architecture. Creating custom events. [ok] ; Understand callbacks [ok]; Closure and scope [ok] ===> Find a resource AND a bug fixing exercise.  
+1. Core Concepts ==> Create a module for the following: Understand an event-based architecture. Creating custom events. [ok] ; Understand callbacks [ok]; Closure and scope [ok] ===> Find a resource AND a bug fixing exercise.
+2. Do [this algorithm](https://www.freecodecamp.com/challenges/sum-all-primes).  And describe the Big-O time complexity.   
 
