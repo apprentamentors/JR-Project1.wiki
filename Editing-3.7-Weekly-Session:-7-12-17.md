@@ -20,3 +20,9 @@
 1. Core concepts modules (next steps)
 2. Go over screencasts / assessment 
 3. Algorithms/Data Structures homework 
+
+
+# Homework
+
+1. Core Concepts ==> Create a module for the following: Understand an event-based architecture. Creating custom events. [ok] ; Understand callbacks [ok]; Closure and scope [ok] ===> Find a resource AND a bug fixing exercise.  
+
