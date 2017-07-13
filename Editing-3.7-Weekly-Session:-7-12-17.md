@@ -13,3 +13,10 @@
  * No
 7. Are there any external circumstances that may be impacting your focus? 
  * No  
+
+
+# Agenda
+
+1. Core concepts modules (next steps)
+2. Go over screencasts / assessment 
+3. Algorithms/Data Structures homework 
